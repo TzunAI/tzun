@@ -264,8 +264,8 @@ unaffected, because it means "the record and its chain link are intact".
 Every production mode obtains an RFC 3161 timestamp for every record, which
 means an **independent third party** attests that a record's digest existed at
 time T.
-Tzun does not operate that party and never will: a timestamp Tzun issued over
-evidence Tzun's SDK captured would be circular, and it is the first thing
+The independent witness on your evidence is never Tzun: a timestamp Tzun issued
+over evidence Tzun's SDK captured would be circular, and it is the first thing
 opposing counsel would attack. The authority is yours to choose.
 
 **The default is FreeTSA, falling over to Sectigo.** With nothing configured,

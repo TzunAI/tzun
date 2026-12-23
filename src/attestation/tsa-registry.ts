@@ -22,11 +22,12 @@
  * higher, fetched from the CA's own published AIA `caIssuers` URL, with its
  * SHA-256 recorded here and asserted by `tests/ts/tsa-registry.test.ts`.
  *
- * TZUN IS NOT IN THIS LIST AND WILL NOT BE. An RFC 3161 token is worth
- * something precisely because an INDEPENDENT third party attested that a
- * digest existed at time T. A timestamp Tzun issued over evidence Tzun's SDK
- * captured is circular, and is the first thing anyone disputing the evidence
- * would attack. Tzun stays TSA-neutral and pluggable.
+ * THE INDEPENDENT WITNESS IS NEVER TZUN, so every authority here is someone
+ * else's. An RFC 3161 token is worth something precisely because an
+ * INDEPENDENT third party attested that a digest existed at time T. A
+ * timestamp Tzun issued over evidence Tzun's SDK captured is circular, and is
+ * the first thing anyone disputing the evidence would attack. Tzun stays
+ * TSA-neutral and pluggable.
  *
  * WHAT A TSA LEARNS ABOUT YOU. An RFC 3161 request carries a
  * `MessageImprint` — a hash algorithm OID and a digest — and nothing else

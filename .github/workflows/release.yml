@@ -252,7 +252,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Node 22
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
 
@@ -450,7 +450,7 @@ jobs:
       - name: Setup Node 22
         # No registry-url: that writes an .npmrc expecting NODE_AUTH_TOKEN.
         # Trusted publishing needs neither; npmjs.com is npm's default.
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           # Nothing is installed from a lockfile here, and nothing a previous
